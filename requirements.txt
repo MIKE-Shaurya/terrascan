@@ -1,0 +1,25 @@
+# Core deep learning
+# NOTE: for GPU (CUDA) support install torch/torchvision from https://pytorch.org/get-started/locally/
+# before running `pip install -r requirements.txt`.
+torch>=2.0
+torchvision>=0.15
+torchsummary>=1.5.1
+
+# Data handling & evaluation
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pillow>=10.0
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.12
+
+# Dataset download (Kaggle)
+opendatasets>=0.1.22
+# `cgi` was removed from the standard library in Python 3.13; opendatasets needs it
+legacy-cgi>=2.6; python_version >= "3.13"
+
+# Notebook environment
+jupyterlab>=4.0
+ipykernel>=6.25

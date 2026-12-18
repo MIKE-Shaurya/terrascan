@@ -1,0 +1,6 @@
+# Keep GitHub language stats focused on Python, not the notebook's embedded outputs
+*.ipynb linguist-documentation
+* text=auto
+*.png binary
+*.jpg binary
+*.jpeg binary
