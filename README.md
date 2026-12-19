@@ -76,7 +76,7 @@ Input (3 x 224 x 224)
 
 ## Grad-CAM
 
-The notebook includes a from-scratch Grad-CAM implementation (forward/backward hooks on the last convolutional block of the custom CNN). It overlays a heatmap on a test image so you can see which regions drove the prediction, which is a useful sanity check that the model is reacting to terrain features rather than image artefacts.
+The notebook includes a from-scratch Grad-CAM implementation (forward/backward hooks on the last convolutional block of the custom CNN). It overlays a heatmap on a test image so you can see which regions drove the prediction, Which is a useful sanity check that the model is reacting to terrain features rather than image artefacts.
 
 ## Project structure
 
